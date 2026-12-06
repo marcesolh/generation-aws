@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 18 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 19 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -131,7 +131,7 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 179 | Migración a Amazon RDS | ⏳ |
+| 179 | [Migración a Amazon RDS](13-modulo-servicios-de-bases-de-datos/01-lab-179-migracion-a-amazon-rds/) | ✅ |
 
 ### 14 · Servicios de redes
 
