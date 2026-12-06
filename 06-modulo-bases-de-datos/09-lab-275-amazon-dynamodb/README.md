@@ -1,6 +1,6 @@
 # Lab 275 · Introducción a Amazon DynamoDB
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -182,4 +182,4 @@ Creé, poblé, modifiqué, consulté y eliminé una tabla de DynamoDB desde la c
 
 ---
 
-⬅️ [Lab 274 · Amazon Aurora](../274-amazon-aurora/) · [Índice](../../README.md)
+⬅️ [Lab 274 · Amazon Aurora](../08-lab-274-amazon-aurora/) · [Índice](../../README.md)

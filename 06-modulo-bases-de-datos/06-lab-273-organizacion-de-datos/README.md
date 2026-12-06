@@ -1,6 +1,6 @@
 # Lab 273 · Organización de datos
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -170,4 +170,4 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 
 ---
 
-⬅️ [Lab 272 · Trabajar con funciones](../272-funciones-sql/) · [Índice](../../README.md) · [Lab 274 · Amazon Aurora](../274-amazon-aurora/) ➡️
+⬅️ [Lab 272 · Trabajar con funciones](../05-lab-272-funciones-sql/) · [Índice](../../README.md) · [Lab 274 · Amazon Aurora](../08-lab-274-amazon-aurora/) ➡️

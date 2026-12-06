@@ -1,6 +1,6 @@
 # Lab 271 · Realización de una búsqueda condicional
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -172,4 +172,4 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 
 ---
 
-⬅️ [Lab 270 · Selección de datos de una base de datos](../270-seleccion-de-datos/) · [Índice](../../README.md) · [Lab 272 · Trabajar con funciones](../272-funciones-sql/) ➡️
+⬅️ [Lab 270 · Selección de datos de una base de datos](../03-lab-270-seleccion-de-datos/) · [Índice](../../README.md) · [Lab 272 · Trabajar con funciones](../05-lab-272-funciones-sql/) ➡️

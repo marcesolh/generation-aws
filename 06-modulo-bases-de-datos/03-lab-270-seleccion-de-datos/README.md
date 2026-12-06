@@ -1,6 +1,6 @@
 # Lab 270 · Selección de datos de una base de datos
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -194,4 +194,4 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 
 ---
 
-⬅️ [Lab 269 · Insertar, actualizar y eliminar datos](../269-insertar-actualizar-eliminar-datos/) · [Índice](../../README.md) · [Lab 271 · Realización de una búsqueda condicional](../271-busqueda-condicional/) ➡️
+⬅️ [Lab 269 · Insertar, actualizar y eliminar datos](../02-lab-269-insertar-actualizar-eliminar-datos/) · [Índice](../../README.md) · [Lab 271 · Realización de una búsqueda condicional](../04-lab-271-busqueda-condicional/) ➡️

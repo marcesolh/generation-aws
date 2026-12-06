@@ -1,6 +1,6 @@
 # Lab 269 · Insertar, actualizar y eliminar datos
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -243,4 +243,4 @@ Tenga en cuenta que hay más entradas en la tabla country.
 
 ---
 
-⬅️ [Lab 268 · Operaciones de tablas de base de datos](../268-operaciones-de-tablas/) · [Índice](../../README.md) · [Lab 270 · Selección de datos de una base de datos](../270-seleccion-de-datos/) ➡️
+⬅️ [Lab 268 · Operaciones de tablas de base de datos](../01-lab-268-operaciones-de-tablas/) · [Índice](../../README.md) · [Lab 270 · Selección de datos de una base de datos](../03-lab-270-seleccion-de-datos/) ➡️

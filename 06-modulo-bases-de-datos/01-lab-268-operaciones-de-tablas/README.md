@@ -1,6 +1,6 @@
 # Lab 268 · Operaciones de tablas de base de datos
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -218,4 +218,4 @@ SHOW DATABASES;
 
 ---
 
-[Índice](../../README.md) · [Lab 269 · Insertar, actualizar y eliminar datos](../269-insertar-actualizar-eliminar-datos/) ➡️
+[Índice](../../README.md) · [Lab 269 · Insertar, actualizar y eliminar datos](../02-lab-269-insertar-actualizar-eliminar-datos/) ➡️

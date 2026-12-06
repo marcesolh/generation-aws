@@ -1,6 +1,6 @@
 # Lab 272 · Trabajar con funciones
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -173,4 +173,4 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 
 ---
 
-⬅️ [Lab 271 · Realización de una búsqueda condicional](../271-busqueda-condicional/) · [Índice](../../README.md) · [Lab 273 · Organización de datos](../273-organizacion-de-datos/) ➡️
+⬅️ [Lab 271 · Realización de una búsqueda condicional](../04-lab-271-busqueda-condicional/) · [Índice](../../README.md) · [Lab 273 · Organización de datos](../06-lab-273-organizacion-de-datos/) ➡️

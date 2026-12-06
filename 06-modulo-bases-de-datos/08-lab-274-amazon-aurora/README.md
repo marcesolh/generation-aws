@@ -1,6 +1,6 @@
 # Lab 274 · Introducción a Amazon Aurora
 
-> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+> **AWS re/Start · Generation Chile** — Módulo 06 · Bases de datos
 
 | | |
 |---|---|
@@ -234,4 +234,4 @@ Creé un clúster de Aurora MySQL en una subred privada, me conecté a él desde
 
 ---
 
-⬅️ [Lab 273 · Organización de datos](../273-organizacion-de-datos/) · [Índice](../../README.md) · [Lab 275 · Amazon DynamoDB](../275-amazon-dynamodb/) ➡️
+⬅️ [Lab 273 · Organización de datos](../06-lab-273-organizacion-de-datos/) · [Índice](../../README.md) · [Lab 275 · Amazon DynamoDB](../09-lab-275-amazon-dynamodb/) ➡️

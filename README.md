@@ -10,26 +10,167 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 
 ---
 
-## 📂 Contenido
+## 📂 Laboratorios
+
+Los módulos y laboratorios siguen el orden del programa AWS re/Start.
+
+<!-- INDICE:INICIO -->
+**Progreso:** 8 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+
+### 01 · Fundamentos de la nube
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 11 | Introducción a Amazon EC2 | ⏳ |
 
 ### 02 · Linux
 
 | Lab | Tema | Estado |
-|---|---|---|
-| — | [Laboratorios de Linux](02-linux/) | 🚧 En preparación |
+|---|---|:---:|
+| 225 / 227 | Línea de comandos | ⏳ |
+| 229 | Usuarios y grupos | ⏳ |
+| 231 | Edición de archivos | ⏳ |
+| 233 | Trabajo con el sistema de archivos | ⏳ |
+| 235 | Trabajo con archivos | ⏳ |
+| 237 | Administración de los permisos de archivos | ⏳ |
+| 247 | Trabajo con comandos | ⏳ |
+| 239 | Procesos administrativos | ⏳ |
+| 241 | Servicios administrativos | ⏳ |
+| 249 | El shell Bash | ⏳ |
+| 251 | Scripts del shell | ⏳ |
+| 243 | Administración del software | ⏳ |
+| 245 | Administración de archivos de registro | ⏳ |
+| 253 | Desafío: scripting de shell | ⏳ |
+
+### 03 · Redes
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 261 | Direcciones IP públicas y privadas | ⏳ |
+| 262 | Direcciones estáticas y dinámicas | ⏳ |
+| 263 | Crear subredes en una VPC | ⏳ |
+| 264 | Recursos de red para una VPC | ⏳ |
+| 266 | Solución de problemas de una red | ⏳ |
+| 267 | Creación de una VPC y una instancia EC2 | ⏳ |
+
+### 04 · Seguridad
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 276 | Endurecimiento de la red | ⏳ |
+| 277 | Endurecimiento de sistemas | ⏳ |
+| 278 | Protección de datos mediante cifrado | ⏳ |
+| 279 | AWS Identity and Access Management (IAM) | ⏳ |
+| 280 | Firewall contra malware | ⏳ |
+| 281 | Supervisar una instancia EC2 | ⏳ |
+
+### 05 · Python
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| — | Laboratorios de Python | ⏳ |
 
 ### 06 · Bases de datos
 
-| Lab | Tema | Servicios / conceptos |
-|---|---|---|
-| 268 | [Operaciones de tablas de base de datos](06-bases-de-datos/268-operaciones-de-tablas/) | `CREATE` · `SHOW` · `ALTER` · `DROP` |
-| 269 | [Insertar, actualizar y eliminar datos](06-bases-de-datos/269-insertar-actualizar-eliminar-datos/) | `INSERT` · `UPDATE` · `DELETE` · importar respaldo |
-| 270 | [Selección de datos](06-bases-de-datos/270-seleccion-de-datos/) | `SELECT` · `COUNT()` · `ORDER BY` · `WHERE` |
-| 271 | [Búsqueda condicional](06-bases-de-datos/271-busqueda-condicional/) | `WHERE` · `BETWEEN` · `LIKE` · `LOWER()` |
-| 272 | [Trabajar con funciones](06-bases-de-datos/272-funciones-sql/) | `SUM` · `AVG` · `SUBSTRING_INDEX` · `TRIM` · `DISTINCT` |
-| 273 | [Organización de datos](06-bases-de-datos/273-organizacion-de-datos/) | `GROUP BY` · `OVER` · `RANK()` |
-| 274 | [Introducción a Amazon Aurora](06-bases-de-datos/274-amazon-aurora/) | Aurora MySQL · RDS · EC2 · Session Manager |
-| 275 | [Introducción a Amazon DynamoDB](06-bases-de-datos/275-amazon-dynamodb/) | DynamoDB · NoSQL · Query vs. Scan |
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 268 | [Operaciones de tablas de base de datos](06-modulo-bases-de-datos/01-lab-268-operaciones-de-tablas/) | ✅ |
+| 269 | [Insertar, actualizar y eliminar datos](06-modulo-bases-de-datos/02-lab-269-insertar-actualizar-eliminar-datos/) | ✅ |
+| 270 | [Selección de datos](06-modulo-bases-de-datos/03-lab-270-seleccion-de-datos/) | ✅ |
+| 271 | [Búsqueda condicional](06-modulo-bases-de-datos/04-lab-271-busqueda-condicional/) | ✅ |
+| 272 | [Trabajar con funciones](06-modulo-bases-de-datos/05-lab-272-funciones-sql/) | ✅ |
+| 273 | [Organización de datos](06-modulo-bases-de-datos/06-lab-273-organizacion-de-datos/) | ✅ |
+| 160 | Crear un servidor de base de datos (Amazon RDS) | ⏳ |
+| 274 | [Introducción a Amazon Aurora](06-modulo-bases-de-datos/08-lab-274-amazon-aurora/) | ✅ |
+| 275 | [Introducción a Amazon DynamoDB](06-modulo-bases-de-datos/09-lab-275-amazon-dynamodb/) | ✅ |
+| 162 | Desafío: crear un servidor de Amazon RDS | ⏳ |
+
+### 07 · Arquitectura de AWS
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| — | AWS CAF, Well-Architected Framework y alta disponibilidad | ⏳ |
+
+### 08 · Operaciones del sistema
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 168 | Instalar y configurar AWS CLI | ⏳ |
+
+### 09 · Herramientas de automatización
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 169 | Uso de AWS Systems Manager | ⏳ |
+
+### 10 · Servidores
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 170 | Creación de un sitio web estático | ⏳ |
+| 171 | Creación de instancias EC2 | ⏳ |
+| 172 | Ejercicio de instancia EC2 | ⏳ |
+| 173 | Solución de problemas al crear una instancia | ⏳ |
+
+### 11 · Escalado y resolución de nombres
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 174 | Escalado y balanceo de carga de una arquitectura | ⏳ |
+| 175 | Uso del escalado automático en AWS | ⏳ |
+| 176 | Amazon Route 53: enrutamiento por conmutación por error | ⏳ |
+
+### 12 · Serverless y contenedores
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 178 | Trabajo con AWS Lambda | ⏳ |
+| 177 | Desafío: ejercicio de AWS Lambda | ⏳ |
+
+### 13 · Servicios de bases de datos de AWS
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 179 | Migración a Amazon RDS | ⏳ |
+
+### 14 · Servicios de redes
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 180 | Configuración de Amazon VPC | ⏳ |
+| 181 | Solución de problemas de una VPC | ⏳ |
+
+### 15 · Almacenamiento y archivado
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 182 | Trabajo con Amazon EBS | ⏳ |
+| 183 | Administración del almacenamiento | ⏳ |
+| 184 | Desafío: ejercicio sobre Amazon S3 | ⏳ |
+| 185 | Trabajo con Amazon S3 | ⏳ |
+
+### 16 · Monitoreo y seguridad
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 186 | Monitoreo de aplicaciones e infraestructura | ⏳ |
+| 187 | Trabajo con AWS CloudTrail | ⏳ |
+
+### 17 · Administración del consumo de recursos
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 188 | Administración de recursos mediante etiquetado | ⏳ |
+| 189 | Optimizar la utilización | ⏳ |
+
+### 18 · Implementación automática y repetible
+
+| Lab | Tema | Estado |
+|---|---|:---:|
+| 190 | Automatización de implementaciones con AWS CloudFormation | ⏳ |
+| 191 | Resolución de problemas en implementaciones de CloudFormation | ⏳ |
+| 192 | Desafío: AWS CloudFormation | ⏳ |
+<!-- INDICE:FIN -->
 
 ---
 
@@ -37,13 +178,15 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 
 ```
 generation-aws/
-├── README.md                  ← este índice
-├── 02-linux/
-└── 06-bases-de-datos/
-    └── 268-operaciones-de-tablas/
-        ├── README.md          ← paso a paso del laboratorio
-        └── img/               ← capturas de pantalla
+├── README.md                         ← este índice
+├── scripts/generar_indice.py         ← actualiza el índice
+└── 06-modulo-bases-de-datos/
+    └── 01-lab-268-operaciones-de-tablas/
+        ├── README.md                 ← paso a paso del laboratorio
+        └── img/                      ← capturas de pantalla
 ```
+
+Para agregar un laboratorio: crear su carpeta con el nombre que aparece en `scripts/generar_indice.py`, poner dentro el `README.md` y la carpeta `img/`, y ejecutar `python scripts/generar_indice.py` para que el índice lo marque como ✅.
 
 ## 📝 Nota
 
