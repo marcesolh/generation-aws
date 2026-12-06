@@ -1,4 +1,13 @@
-# Laboratorio / Práctica: Insertar, actualizar y eliminar datos en una base de datos
+# Lab 269 · Insertar, actualizar y eliminar datos
+
+> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+
+| | |
+|---|---|
+| **Servicios** | Amazon EC2 (Command Host), AWS Systems Manager (Session Manager) |
+| **Motor de base de datos** | MariaDB / MySQL |
+| **Herramienta** | Cliente de línea de comandos `mysql` |
+| **Conceptos SQL** | INSERT, UPDATE, DELETE, importación de respaldo SQL |
 
 ## 📋 Descripción del Reto
 Este laboratorio muestra cómo insertar, actualizar, eliminar e importar filas de datos usando el Lenguaje de consulta estructurada (SQL).
@@ -11,12 +20,12 @@ Eliminar filas de una tabla
 Importar filas de un archivo de respaldo de base de datos
 Cuando comience este laboratorio, los siguientes recursos ya estarán creados para usted:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/recursos1.jpg)
+![](img/recursos1.jpg)
 
 Una instancia de Command Host y una base de datos world que contiene tres tablas
 Al finalizar este laboratorio, la arquitectura se verá como en el siguiente ejemplo:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/recursos2.jpg)
+![](img/recursos2.jpg)
 
 Un usuario de laboratorio está conectado a una instancia de base de datos. Se muestran las operaciones Insertar, Actualizar y Eliminar.
 Los datos de muestra en este curso se obtuvieron de Statistics Finland, estadísticas regionales generales, 4 de febrero de 2022.
@@ -25,10 +34,6 @@ Los datos de muestra en este curso se obtuvieron de Statistics Finland, estadís
 ## Escenario
 * El equipo de operaciones de base de datos creó una base de datos relacional llamada world que contiene tres tablas: city, country y countrylanguage. Tiene que validar la configuración de la base de datos al ejecutar los statements INSERT, UPDATE y DELETE en la tabla country.  
 
-## 🛠️ Tecnologías y Herramientas Utilizadas
-* **Base de Datos / Motor:** (Ej. PostgreSQL, MySQL, Amazon RDS, etc.)
-* **Herramienta de Consulta (IDE):** (Ej. DBeaver, pgAdmin, MySQL Workbench, etc.)
-* **Conceptos aplicados:** (Ej. INNER JOIN, GROUP BY, Subconsultas, Índices, etc.)
 
 
 
@@ -43,17 +48,17 @@ En el panel de navegación izquierdo, elija Instances (Instancias).
 Junto a la instancia etiquetada Command Host, seleccione la casilla  y luego seleccione Connect (Conectar)(referido en la siguiente imagen).
 Nota: Si no ve Command Host, probablemente el laboratorio aún está siendo aprovisionado, o quizás esté usando otra Región.
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/instancia%20Ec2.jpg)
+![](img/instancia-ec2.jpg)
 
 En Connect to instance (Conexión a instancia), elija la pestaña Session Manager.
 Elija Connect (Conectar) para abrir una ventana de terminal.
 Nota: Si el botón Connect (Conectar) no está disponible, espere unos minutos y vuelva a intentarlo.
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/entrar%20a%20la%20consola.png)
+![](img/entrar-a-la-consola.png)
 
 consola.
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Consola.png)
+![](img/consola.png)
 
 
 
@@ -70,11 +75,11 @@ sh-4.2$ sudo su
 ```
  El cliente de línea de comandos MySQL es un shell SQL que puede usar para interactuar con los motores de base de datos.
  
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/img/Descripci%C3%B3n1.png)
+![](img/descripcion1.png)
 
 resultado:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/C1.png)
+![](img/c1.png)
 
 
 Para mostrar las bases de datos existentes, ingrese el siguiente comando en el terminal. Tome nota delas bases de datos actualmente disponibles.
@@ -84,7 +89,7 @@ SHOW DATABASES;
 
 resultado:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/C2.png)
+![](img/c2.png)
 
 
 ## Tarea 2: Insertar datos en una tabla
@@ -106,7 +111,7 @@ INSERT INTO world.country VALUES ('AUS','Australia','Oceania','Australia and New
 ```
 
 resultado: 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Insert1.png)
+![](img/insert1.png)
 
 3-Para verificar que se insertaron dos filas correctamente en la tabla country, ejecute la siguiente consulta.
 
@@ -115,9 +120,9 @@ SELECT * FROM world.country;
 ```
 La tabla ahora debe contener dos filas y debe aparecer como se muestra a continuación:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Descripci%C3%B3n2.png)
+![](img/descripcion2.png)
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/tabla%20country.png)
+![](img/tabla-country.png)
 
 
 ## Tarea 3: Actualizar filas en una tabla
@@ -127,7 +132,7 @@ Para establecer el valor en la columna Population en 0 para ambas filas en la ta
 ```sql
 UPDATE world.country SET Population = 0;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Cap1.png)
+![](img/cap1.png)
 
 Todas las filas se actualizan porque la statement UPDATE no incluye una condición WHERE. Una cláusula WHERE usa condiciones para filtrar filas arrojadas por una consulta. El siguiente laboratorio introduce la cláusula WHERE.
 
@@ -136,21 +141,21 @@ Para verificar que la columna Population en la tabla country se actualizó, ejec
 ```sql
 SELECT * FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Cap2.png)
+![](img/cap2.png)
 
 Para establecer el valor en la columna Population en 0 para ambas filas en la tabla country, ejecute la siguiente statement UPDATE.
 
 ```sql
 UPDATE world.country SET Population = 100, SurfaceArea = 100;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/img/Cap3.png)
+![](img/cap3.png)
 
 Para verificar que la columna Population y SurfaceArea en la tabla country se actualizaron, ejecute el siguiente comando.
 
 ```sql
 SELECT * FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/Cap4.png)
+![](img/cap4.png)
 
 
 
@@ -165,7 +170,7 @@ Para eliminar las filas ALL desde la tabla country, ejecute el siguiente comando
 ```sql
 DELETE FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/del1.png)
+![](img/del1.png)
 
 Ya que la statement DELETE no incluye una condición WHERE, se eliminan todas las filas.
 
@@ -174,7 +179,7 @@ Para verificar que todas las filas se eliminaron de la tabla country, ejecute el
 ```sql
 SELECT * FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/del2.png)
+![](img/del2.png)
 
 ## Tarea 5: Importar datos usando un archivo SQL.
 
@@ -185,13 +190,13 @@ Para salir del terminal MySQL, ejecute el siguiente comando:
 ```sql
 QUIT;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q1.png)
+![](img/q1.png)
 
 Para verificar que el archivo world.sql se haya descargado, ejecute el siguiente comando.
 ```sql
 ls /home/ec2-user/world.sql
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q2.png)
+![](img/q2.png)
 
 Recuperar comandos de Linux
 Insertar las filas individuales en una tabla es un proceso lento. Puede crear un archivo de script SQL que contiene un grupo de statements SQL para cargar datos rápidamente en una base de datos. Para cargar filas en la tabla country, ejecute el siguiente comando.
@@ -199,7 +204,7 @@ Insertar las filas individuales en una tabla es un proceso lento. Puede crear un
 ```sql
 mysql -u root --password='re:St@rt!9' < /home/ec2-user/world.sql
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q3.png)
+![](img/q3.png)
 
 Este archivo de base de datos agrega dos tablas adicionales e inserta datos en las tres etiquetas.
 
@@ -207,14 +212,14 @@ Para reconectarse a la base de datos, ejecute el siguiente comando.
 ```sql
 mysql -u root --password='re:St@rt!9'
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q4.png)
+![](img/q4.png)
 
 Para verificar que el script se ejecutó correctamente, ejecute el siguiente comando.
 ```sql
 USE world;
 SHOW TABLES;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q5.png)
+![](img/q5.png)
 
 Observe haya tres tablas llamadas city, country y countrylanguage.
 
@@ -223,7 +228,19 @@ Para verificar que las filas se cargaron correctamente, ejecute el siguiente com
 ```sql
 SELECT * FROM country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/269--Lab%20-%20Insertar%2C%20actualizar%20y%20eliminar%20datos%20en%20una%20base%20de%20datos/269/q6.png)
+![](img/q6.png)
 
 Tenga en cuenta que hay más entradas en la tabla country.
 
+---
+
+## 💡 Conceptos clave
+
+- **DML (Data Manipulation Language):** `INSERT`, `UPDATE` y `DELETE` cambian los *datos* de una tabla.
+- **`UPDATE` y `DELETE` sin `WHERE` afectan todas las filas:** siempre conviene revisar la condición antes de ejecutarlos.
+- **Importar un archivo `.sql`** permite cargar muchos registros de una vez desde un respaldo.
+- **Verificar con `SELECT`** después de cada cambio confirma que el resultado es el esperado.
+
+---
+
+⬅️ [Lab 268 · Operaciones de tablas de base de datos](../268-operaciones-de-tablas/) · [Índice](../../README.md) · [Lab 270 · Selección de datos de una base de datos](../270-seleccion-de-datos/) ➡️

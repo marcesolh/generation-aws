@@ -1,4 +1,13 @@
-# Laboratorio / Práctica: Selección de datos de una base de datos
+# Lab 270 · Selección de datos de una base de datos
+
+> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+
+| | |
+|---|---|
+| **Servicios** | Amazon EC2 (Command Host), AWS Systems Manager (Session Manager) |
+| **Motor de base de datos** | MariaDB / MySQL |
+| **Herramienta** | Cliente de línea de comandos `mysql` |
+| **Conceptos SQL** | SELECT, COUNT(), AS, ORDER BY, WHERE, AND |
 
 ## 📋 Escenario
 El equipo de operaciones de base de datos creó una base de datos relacional llamada world que contiene tres tablas: city, country y countrylanguage. Según los casos prácticos específicos definidos en el ejercicio de laboratorio, escribirá algunas consultas usando operadores de base de datos y la statement SELECT.
@@ -21,12 +30,12 @@ Después de completar este laboratorio, podrá realizar lo siguiente:
   AND
 ```
 Cuando comience este en laboratorio, los siguientes recursos ya estarán creados para usted:
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/Cap1.png)
+![](img/cap1.png)
 
 Una instancia de Command Host y una base de datos world que contiene tres tablas
 Al final de este laboratorio, habrá usado la statement SELECT y algunas operaciones de base de datos comunes:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/Cap2.png)
+![](img/cap2.png)
 
 Un usuario de laboratorio está conectado a una instancia de base de datos. También muestra algunas operaciones de base de datos que se usan con frecuencia.
 
@@ -44,7 +53,7 @@ Junto a la instancia etiquetada Command Host, seleccione la casilla  y luego sel
 
 Nota: Si no ve Command Host, probablemente el laboratorio aún está siendo aprovisionado, o quizás esté usando otra Región.
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/270-1.png)
+![](img/270-1.png)
 
 Para Connect to instance (Conectarse a instancia), seleccione la pestaña Session Manager.
 
@@ -60,13 +69,13 @@ sudo su
 cd /home/ec2-user/
 ```
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/Cap3.png)
+![](img/cap3.png)
 Para conectarse al servicio de base de datos, ejecute el siguiente comando en el terminal. Se configuró una contraseña cuando se instaló la base de datos.
 
 ```sql
 mysql -u root --password='re:St@rt!9'
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/270-2.png)
+![](img/270-2.png)
 ## Tarea 2: Consulte la base de datos world
 
 En esta tarea, consultará la base de datos world usando varias statement SELECT y funciones de la base de datos.
@@ -75,7 +84,7 @@ Para mostrar las bases de datos existentes, ingrese el siguiente comando en el t
 ```sql
 SHOW DATABASES;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/270-3.png)
+![](img/270-3.png)
 
 Verifique que la base de datos llamada world esté disponible. Si la base de datos world no está disponible, póngase en contacto con su instructor.
 
@@ -83,7 +92,11 @@ Para mostrar una lista de todas las columnas y sus propiedades en la tabla count
 ```sql
 SELECT * FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/5.png)
+![](img/cap4.png)
+
+Al final del resultado se ve el total de filas de la tabla:
+
+![](img/270-4.png)
 
 Para consultar la cantidad de filas en una tabla, puede usar la función COUNT() en una statement SELECT. Para contar todas las filas en la tabla, puede usar COUNT(*). Para contar la cantidad de filas que tienen un valor en una columna específica, incluya nombre de la columna como un parámetro en la función COUNT(): por ejemplo, COUNT(Population). Para una lista de la cantidad de filas en la tabla country, ejecute la siguiente consulta.
 
@@ -91,13 +104,13 @@ Para consultar la cantidad de filas en una tabla, puede usar la función COUNT()
 SELECT COUNT(*) FROM world.country;
 ```
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/5.png)
+![](img/5.png)
 
 Por una lista de todas las columnas en la tabla country, ejecute la siguiente consulta. Esta consulta se ejecuta para comprender el esquema de la tabla.
 ```sql
 SHOW COLUMNS FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/6.png)
+![](img/6.png)
 
 Para consultar columnas específicas en la tabla world, ejecute la siguiente consulta para arrojar un conjunto de resultados que incluya las columnas Name, Capital, Region, SurfaceArea y Population.
 
@@ -105,14 +118,14 @@ Para consultar columnas específicas en la tabla world, ejecute la siguiente con
 SELECT Name, Capital, Region, SurfaceArea, Population FROM world.country;
 ```
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/7.png)
+![](img/7.png)
 
 Los nombres de columnas de la base de datos en ocasiones no son fáciles de usar para los usuarios. Para agregar un nombre de columna más descriptivo al resultado de la consulta, puede usar la opción AS. Ejecute la siguiente consulta que incluya esta opción.
 ```sql
 SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country;
 ```
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/Cap5.png))
+![](img/cap5.png)
 
 De ser necesario, desplazarse hasta la parte superior de los resultados de la consulta y observe que la columna SurfaceArea se muestre como Surface Area.
 
@@ -121,7 +134,7 @@ Los conjuntos de resultados ordenados son más fáciles de ver y trabajar con el
 ```sql
 SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country ORDER BY Population;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/8.png)
+![](img/8.png)
 
 La opción ORDER BY ordena los datos en orden ascendente.
 
@@ -129,13 +142,13 @@ Para ordenar los datos en orden descendente, use la opción DESC con ORDER BY. E
 ```sql
 SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country ORDER BY Population DESC;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/Cap6.png) 
+![](img/cap6.png) 
 
 Puede agregar condiciones a las statements SELECT usando la cláusula WHERE. Por ejemplo, para listar todas las filas con una población mayor de 50.000.000, ejecute la siguiente consulta.
 ```sql
 SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country WHERE Population > 50000000 ORDER BY Population DESC;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/9.png)
+![](img/9.png)
 
 Usó el operador de comparación >. De forma similar, puede usar otros operadores de comparación para comparar valores.
 
@@ -145,10 +158,23 @@ La siguiente consulta usa dos condiciones: todas las filas con una población ma
 ```sql
 SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country WHERE Population > 50000000 AND Population < 100000000 ORDER BY Population DESC;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/270--Lab-Selecci%C3%B3n%20de%20datos%20de%20una%20base%20de%20datos/270/10.png)
+![](img/10.png)
+
+## Desafío
+
+Consultar los países del sur de Europa (*Southern Europe*) con una población mayor a 50.000.000.
+
+```sql
+SELECT Name, Capital, Region, SurfaceArea AS "Surface Area", Population FROM world.country WHERE Population > 50000000 AND Region = "Southern Europe";
+```
+
+Resultado: **Italia** es el único país que cumple ambas condiciones.
+
+![](img/reto11.png)
+
+## 🔗 Recursos
 
 
-Para obtener más información acerca de los operadores de comparación, consulte la sección Recursos adicionales al final del laboratorio.
 Para obtener más información acerca de las funciones y operadores de bases de datos, consulte los siguientes recursos:
 
 [Statement SELECT](https://mariadb.com/docs?q=select)
@@ -157,5 +183,15 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 [Operadores](https://mariadb.com/docs/server/reference/sql-structure/operators)
 [operadores de comparación](https://mariadb.com/docs/server/reference/sql-structure/operators/comparison-operators)
 
+---
 
+## 💡 Conceptos clave
 
+- **`SELECT`** permite elegir solo las columnas necesarias en vez de traer toda la tabla con `*`.
+- **`COUNT(*)`** cuenta filas; `COUNT(columna)` cuenta solo las filas con valor en esa columna.
+- **`AS`** crea alias para que los resultados sean más legibles.
+- **`ORDER BY ... DESC`** ordena de mayor a menor; **`WHERE` + `AND`** combina varias condiciones.
+
+---
+
+⬅️ [Lab 269 · Insertar, actualizar y eliminar datos](../269-insertar-actualizar-eliminar-datos/) · [Índice](../../README.md) · [Lab 271 · Realización de una búsqueda condicional](../271-busqueda-condicional/) ➡️

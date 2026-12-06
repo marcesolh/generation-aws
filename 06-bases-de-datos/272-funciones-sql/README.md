@@ -1,4 +1,13 @@
-# Laboratorio / Práctica: Trabajar con funciones
+# Lab 272 · Trabajar con funciones
+
+> **AWS re/Start · Generation Chile** — Módulo 06: Bases de datos
+
+| | |
+|---|---|
+| **Servicios** | Amazon EC2 (Command Host), AWS Systems Manager (Session Manager) |
+| **Motor de base de datos** | MariaDB / MySQL |
+| **Herramienta** | Cliente de línea de comandos `mysql` |
+| **Conceptos SQL** | SUM(), MIN(), MAX(), AVG(), SUBSTRING_INDEX(), LENGTH(), TRIM(), DISTINCT |
 
 ## 📋 Escenario
 El equipo de operaciones de base de datos creó una base de datos relacional llamada world que contiene tres tablas: city, country y countrylanguage. Según los casos prácticos específicos definidos en el ejercicio de laboratorio, escribirá algunas consultas usando funciones de base de datos con la statement SELECT y la cláusula WHERE.
@@ -17,13 +26,13 @@ Después de completar este laboratorio, podrá realizar lo siguiente:
   
 Cuando comience este en laboratorio, los siguientes recursos ya estarán creados para usted:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap01.png)
+![](img/cap01.png)
 
 Una instancia de Command Host y una base de datos world que contiene tres tablas
 
 Al final de este laboratorio, habrá usado la statement SELECT y la cláusula WHERE con algunas funciones de base de datos comunes:
 
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap02.png)
+![](img/cap02.png)
 
 Un usuario de laboratorio está conectado a una instancia de base de datos. También muestra algunas funciones de base de datos SQL usadas con frecuencia.
 
@@ -61,7 +70,7 @@ Para conectarse al servicio de base de datos, ejecute el siguiente comando en el
 ```sql
 mysql -u root --password='re:St@rt!9'
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap1.png)
+![](img/cap1.png)
 
 ## Tarea 2: Consulte la base de datos world
 
@@ -70,7 +79,7 @@ En esta tarea, consultará la base de datos world usando varias statements SELEC
 ```sql
 SHOW DATABASES;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap2.png)
+![](img/cap2.png)
 
 Verfique que la base de datos world esté disponible. Si la base de datos world no está disponible, póngase en contacto con su instructor.
 
@@ -78,13 +87,13 @@ Para mostrar una lista de todas las columnas y sus propiedades en la tabla count
 ```sql
 SELECT * FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap3.png)
+![](img/cap3.png)
 
 La siguiente consulta demuestra cómo usar las funciones agregadas SUM(), MIN(), MAX() y AVG() para resumir datos. Ya que la consulta no incluye una condición WHERE, la función agrega datos de todos los registros en la tabla country. Ejecute la siguiente consulta.
 ```sql
 SELECT sum(Population), avg(Population), max(Population), min(Population), count(Population) FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap4.png)
+![](img/cap4.png)
 
 * SUM() suma todos los valores de población juntos.
 * AVG() genera un promedio de todos los valores de población.
@@ -97,7 +106,7 @@ En algunos casos, es posible que necesite dividir una cadena. La siguiente consu
 ```sql
 SELECT Region, substring_index(Region, " ", 1) FROM world.country;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap5.png)
+![](img/cap5.png)
 
 Después de ejecutar la consulta, notará que la segunda columna incluye el comienzo del nombre de cada región.  
 A veces puede necesitar buscar filas usando un fragmento de cadena. La siguiente consulta incluye SUBSTRING_FUNCTION() como parte de una condición en la cláusula WHERE para filtrar registros que incluyen Southern en la primera parte del nombre de la región. Ejecute la siguiente consulta.
@@ -105,26 +114,26 @@ A veces puede necesitar buscar filas usando un fragmento de cadena. La siguiente
 ```sql
 SELECT Name, Region from world.country WHERE substring_index(Region, " ", 1) = "Southern";
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap6.png)
+![](img/cap6.png)
 Puede usar las funciones LENGTH() y TRIM() para determinar cuántos caracteres tiene una cadena. TRIM() borra los espacios en blanco iniciales y finales y la función LENGTH() arroja un conteo de los caracteres resultantes. Siguiente ejemplo arroja las regiones que tienen menos de diez caracteres en sus nombres. Ejecute la siguiente consulta.
 ```sql
 SELECT Region FROM world.country WHERE LENGTH(TRIM(Region)) < 10;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap7.png)
+![](img/cap7.png)
 
 Es posible que haya notado registros duplicados en el ejemplo anterior. Puede usar la función DISTINCT() para filtrar los duplicados. Ejecute la siguiente consulta.
 
 ```sql
 SELECT DISTINCT(Region) FROM world.country WHERE LENGTH(TRIM(Region)) < 10;
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap8.png)
+![](img/cap8.png)
 
 ## Desafío
 Consulte la tabla country para arrojar un conjunto de registros basado en el siguiente requisito.
 ```sql
 SELECT Name, substring_index(Region, "/", 1) as "Region Name 1",substring_index(region, "/", -1) as "Region Name 2" FROM world.country WHERE Region = "Micronesia/Caribbean";
 ```
-![](https://github.com/marcesolh/generation-aws/blob/main/generation-aws/06-Base%20de%20Datos/272--Lab%20-%20Trabajar%20con%20funciones/272/Cap9.png)
+![](img/cap9.png)
 
 ## Conclusión
 * Usar las funciones agregadas SUM(), MIN(), MAX() y AVG() para resumir datos.
@@ -153,5 +162,15 @@ Para obtener más información acerca de las funciones y operadores de bases de 
 
 [Función TRIM](https://mariadb.com/docs/server/reference/sql-functions/string-functions/length)
 
+---
 
+## 💡 Conceptos clave
 
+- **Funciones de agregación** (`SUM`, `MIN`, `MAX`, `AVG`) resumen muchas filas en un solo valor.
+- **Funciones de texto** (`SUBSTRING_INDEX`, `LENGTH`, `TRIM`) limpian y transforman cadenas.
+- **`DISTINCT`** elimina valores duplicados del resultado.
+- Las funciones se pueden usar tanto en el `SELECT` como en el `WHERE`.
+
+---
+
+⬅️ [Lab 271 · Realización de una búsqueda condicional](../271-busqueda-condicional/) · [Índice](../../README.md) · [Lab 273 · Organización de datos](../273-organizacion-de-datos/) ➡️
