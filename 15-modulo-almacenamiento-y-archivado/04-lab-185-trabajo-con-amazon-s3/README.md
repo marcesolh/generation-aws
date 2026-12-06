@@ -301,4 +301,4 @@ El bucket compartido funciona como se diseñó:
 
 ---
 
-⬅️ [Lab 184 · Desafío: Amazon S3](../03-lab-184-desafio-amazon-s3/) · [Índice](../../README.md)
+⬅️ [Lab 184 · Desafío: Amazon S3](../03-lab-184-desafio-amazon-s3/) · [Índice](../../README.md) · [Lab 186 · Monitoreo de aplicaciones e infraestructura](../../16-modulo-monitoreo-y-seguridad/01-lab-186-monitoreo-de-aplicaciones-e-infraestructura/) ➡️

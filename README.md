@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 25 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 27 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -153,8 +153,8 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 186 | Monitoreo de aplicaciones e infraestructura | ⏳ |
-| 187 | Trabajo con AWS CloudTrail | ⏳ |
+| 186 | [Monitoreo de aplicaciones e infraestructura](16-modulo-monitoreo-y-seguridad/01-lab-186-monitoreo-de-aplicaciones-e-infraestructura/) | ✅ |
+| 187 | [Trabajo con AWS CloudTrail](16-modulo-monitoreo-y-seguridad/02-lab-187-trabajo-con-aws-cloudtrail/) | ✅ |
 
 ### 17 · Administración del consumo de recursos
 
