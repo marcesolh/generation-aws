@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 13 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 16 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -116,9 +116,9 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 174 | Escalado y balanceo de carga de una arquitectura | ⏳ |
-| 175 | Uso del escalado automático en AWS | ⏳ |
-| 176 | Amazon Route 53: enrutamiento por conmutación por error | ⏳ |
+| 174 | [Escalado y balanceo de carga de una arquitectura](11-modulo-escalado-y-resolucion-de-nombres/01-lab-174-escalado-y-balanceo-de-carga/) | ✅ |
+| 175 | [Uso del escalado automático en AWS](11-modulo-escalado-y-resolucion-de-nombres/02-lab-175-escalado-automatico/) | ✅ |
+| 176 | [Amazon Route 53: enrutamiento por conmutación por error](11-modulo-escalado-y-resolucion-de-nombres/03-lab-176-route-53-enrutamiento-por-conmutacion-por-error/) | ✅ |
 
 ### 12 · Serverless y contenedores
 
