@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 32 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 34 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -95,13 +95,13 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 168 | Instalar y configurar AWS CLI | ⏳ |
+| 168 | [Instalar y configurar AWS CLI](08-modulo-operaciones-del-sistema/01-lab-168-instalar-y-configurar-aws-cli/) | ✅ |
 
 ### 09 · Herramientas de automatización
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 169 | Uso de AWS Systems Manager | ⏳ |
+| 169 | [Uso de AWS Systems Manager](09-modulo-herramientas-de-automatizacion/01-lab-169-aws-systems-manager/) | ✅ |
 
 ### 10 · Servidores
 

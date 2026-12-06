@@ -326,4 +326,4 @@ Publiqué un sitio web estático en Amazon S3 usando solo la AWS CLI, creé un u
 
 ---
 
-[Índice](../../README.md) · [Lab 171 · Creación de instancias EC2](../02-lab-171-creacion-de-instancias-ec2/) ➡️
+⬅️ [Lab 169 · Uso de AWS Systems Manager](../../09-modulo-herramientas-de-automatizacion/01-lab-169-aws-systems-manager/) · [Índice](../../README.md) · [Lab 171 · Creación de instancias EC2](../02-lab-171-creacion-de-instancias-ec2/) ➡️
