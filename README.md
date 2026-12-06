@@ -15,13 +15,13 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 8 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 9 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 11 | Introducción a Amazon EC2 | ⏳ |
+| 11 | [Introducción a Amazon EC2](01-modulo-fundamentos-de-la-nube/01-lab-11-introduccion-a-amazon-ec2/) | ✅ |
 
 ### 02 · Linux
 
