@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 19 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 21 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -137,8 +137,8 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 180 | Configuración de Amazon VPC | ⏳ |
-| 181 | Solución de problemas de una VPC | ⏳ |
+| 180 | [Configuración de Amazon VPC](14-modulo-servicios-de-redes/01-lab-180-configuracion-de-amazon-vpc/) | ✅ |
+| 181 | [Solución de problemas de una VPC](14-modulo-servicios-de-redes/02-lab-181-solucion-de-problemas-de-una-vpc/) | ✅ |
 
 ### 15 · Almacenamiento y archivado
 

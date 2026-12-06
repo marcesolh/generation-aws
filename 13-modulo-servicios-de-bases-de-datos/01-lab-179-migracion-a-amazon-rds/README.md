@@ -293,4 +293,4 @@ Migré la base de datos de la cafetería desde una EC2 a **Amazon RDS for MariaD
 
 ---
 
-⬅️ [Lab 177 · Desafío: AWS Lambda](../../12-modulo-serverless-y-contenedores/02-lab-177-desafio-aws-lambda/) · [Índice](../../README.md)
+⬅️ [Lab 177 · Desafío: AWS Lambda](../../12-modulo-serverless-y-contenedores/02-lab-177-desafio-aws-lambda/) · [Índice](../../README.md) · [Lab 180 · Configuración de Amazon VPC](../../14-modulo-servicios-de-redes/01-lab-180-configuracion-de-amazon-vpc/) ➡️
