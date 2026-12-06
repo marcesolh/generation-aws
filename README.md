@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 27 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 29 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -160,8 +160,8 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 188 | Administración de recursos mediante etiquetado | ⏳ |
-| 189 | Optimizar la utilización | ⏳ |
+| 188 | [Administración de recursos mediante etiquetado](17-modulo-administracion-del-consumo-de-recursos/01-lab-188-administracion-de-recursos-con-etiquetas/) | ✅ |
+| 189 | [Optimizar la utilización](17-modulo-administracion-del-consumo-de-recursos/02-lab-189-optimizar-la-utilizacion/) | ✅ |
 
 ### 18 · Implementación automática y repetible
 

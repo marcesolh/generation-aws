@@ -332,4 +332,4 @@ Con CloudTrail reconstruí el ataque: el usuario IAM `chaos` usó la CLI desde l
 
 ---
 
-⬅️ [Lab 186 · Monitoreo de aplicaciones e infraestructura](../01-lab-186-monitoreo-de-aplicaciones-e-infraestructura/) · [Índice](../../README.md)
+⬅️ [Lab 186 · Monitoreo de aplicaciones e infraestructura](../01-lab-186-monitoreo-de-aplicaciones-e-infraestructura/) · [Índice](../../README.md) · [Lab 188 · Administración de recursos mediante etiquetado](../../17-modulo-administracion-del-consumo-de-recursos/01-lab-188-administracion-de-recursos-con-etiquetas/) ➡️
