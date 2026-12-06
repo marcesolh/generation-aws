@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 9 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 13 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -107,10 +107,10 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 170 | Creación de un sitio web estático | ⏳ |
-| 171 | Creación de instancias EC2 | ⏳ |
-| 172 | Ejercicio de instancia EC2 | ⏳ |
-| 173 | Solución de problemas al crear una instancia | ⏳ |
+| 170 | [Creación de un sitio web estático](10-modulo-servidores/01-lab-170-sitio-web-estatico/) | ✅ |
+| 171 | [Creación de instancias EC2](10-modulo-servidores/02-lab-171-creacion-de-instancias-ec2/) | ✅ |
+| 172 | [Ejercicio de instancia EC2](10-modulo-servidores/03-lab-172-ejercicio-de-instancia-ec2/) | ✅ |
+| 173 | [Solución de problemas al crear una instancia](10-modulo-servidores/04-lab-173-solucion-de-problemas-al-crear-instancias/) | ✅ |
 
 ### 11 · Escalado y resolución de nombres
 
