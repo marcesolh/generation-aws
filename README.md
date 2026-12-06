@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 16 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 18 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -124,8 +124,8 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 178 | Trabajo con AWS Lambda | ⏳ |
-| 177 | Desafío: ejercicio de AWS Lambda | ⏳ |
+| 178 | [Trabajo con AWS Lambda](12-modulo-serverless-y-contenedores/01-lab-178-trabajo-con-aws-lambda/) | ✅ |
+| 177 | [Desafío: ejercicio de AWS Lambda](12-modulo-serverless-y-contenedores/02-lab-177-desafio-aws-lambda/) | ✅ |
 
 ### 13 · Servicios de bases de datos de AWS
 
