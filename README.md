@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 21 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 25 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -144,10 +144,10 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 182 | Trabajo con Amazon EBS | ⏳ |
-| 183 | Administración del almacenamiento | ⏳ |
-| 184 | Desafío: ejercicio sobre Amazon S3 | ⏳ |
-| 185 | Trabajo con Amazon S3 | ⏳ |
+| 182 | [Trabajo con Amazon EBS](15-modulo-almacenamiento-y-archivado/01-lab-182-trabajo-con-amazon-ebs/) | ✅ |
+| 183 | [Administración del almacenamiento](15-modulo-almacenamiento-y-archivado/02-lab-183-administracion-del-almacenamiento/) | ✅ |
+| 184 | [Desafío: ejercicio sobre Amazon S3](15-modulo-almacenamiento-y-archivado/03-lab-184-desafio-amazon-s3/) | ✅ |
+| 185 | [Trabajo con Amazon S3](15-modulo-almacenamiento-y-archivado/04-lab-185-trabajo-con-amazon-s3/) | ✅ |
 
 ### 16 · Monitoreo y seguridad
 

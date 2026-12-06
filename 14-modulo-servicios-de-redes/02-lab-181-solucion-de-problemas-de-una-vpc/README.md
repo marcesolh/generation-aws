@@ -316,4 +316,4 @@ También activé los registros de flujo y los analicé con `grep`. Ahí aprendí
 
 ---
 
-⬅️ [Lab 180 · Configuración de Amazon VPC](../01-lab-180-configuracion-de-amazon-vpc/) · [Índice](../../README.md)
+⬅️ [Lab 180 · Configuración de Amazon VPC](../01-lab-180-configuracion-de-amazon-vpc/) · [Índice](../../README.md) · [Lab 182 · Trabajo con Amazon EBS](../../15-modulo-almacenamiento-y-archivado/01-lab-182-trabajo-con-amazon-ebs/) ➡️
