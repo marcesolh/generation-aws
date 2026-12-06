@@ -15,7 +15,7 @@ Cada laboratorio incluye el objetivo, el paso a paso con capturas de pantalla, l
 Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 <!-- INDICE:INICIO -->
-**Progreso:** 29 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
+**Progreso:** 32 de 64 laboratorios documentados (✅ documentado · ⏳ pendiente)
 
 ### 01 · Fundamentos de la nube
 
@@ -167,9 +167,9 @@ Los módulos y laboratorios siguen el orden del programa AWS re/Start.
 
 | Lab | Tema | Estado |
 |---|---|:---:|
-| 190 | Automatización de implementaciones con AWS CloudFormation | ⏳ |
-| 191 | Resolución de problemas en implementaciones de CloudFormation | ⏳ |
-| 192 | Desafío: AWS CloudFormation | ⏳ |
+| 190 | [Automatización de implementaciones con AWS CloudFormation](18-modulo-implementacion-automatica-y-repetible/01-lab-190-automatizacion-con-cloudformation/) | ✅ |
+| 191 | [Resolución de problemas en implementaciones de CloudFormation](18-modulo-implementacion-automatica-y-repetible/02-lab-191-solucion-de-problemas-en-cloudformation/) | ✅ |
+| 192 | [Desafío: AWS CloudFormation](18-modulo-implementacion-automatica-y-repetible/03-lab-192-desafio-cloudformation/) | ✅ |
 <!-- INDICE:FIN -->
 
 ---

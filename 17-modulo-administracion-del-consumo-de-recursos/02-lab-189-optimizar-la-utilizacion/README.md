@@ -188,4 +188,4 @@ Eliminé el software que sobraba (MariaDB local), ajusté el tamaño de la insta
 
 ---
 
-⬅️ [Lab 188 · Administración de recursos mediante etiquetado](../01-lab-188-administracion-de-recursos-con-etiquetas/) · [Índice](../../README.md)
+⬅️ [Lab 188 · Administración de recursos mediante etiquetado](../01-lab-188-administracion-de-recursos-con-etiquetas/) · [Índice](../../README.md) · [Lab 190 · Automatización con CloudFormation](../../18-modulo-implementacion-automatica-y-repetible/01-lab-190-automatizacion-con-cloudformation/) ➡️
